@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 基础主题，供 AndroidManifest 引用；实际 UI 由 Compose Theme 接管 -->
+    <style name="Theme.LyrEcho" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- 启动屏主题（core-splashscreen） -->
+    <style name="Theme.LyrEcho.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/lyrecho_splash_bg</item>
+        <item name="postSplashScreenTheme">@style/Theme.LyrEcho</item>
+    </style>
+</resources>

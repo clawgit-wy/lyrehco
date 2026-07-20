@@ -1,0 +1,57 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+android-native/.gradle/
+android-native/build/
+android-native/app/build/
+android-native/app/release/
+android-native/app/debug/
+
+# Local configuration file (sdk path, etc)
+android-native/local.properties
+
+# Android Studio / IntelliJ
+android-native/.idea/
+*.iml
+.idea/
+
+# Keystore files
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Log Files
+*.log
+
+# OS
+.DS_Store
+
+# Env
+.env
+.env.local
+
+# Node (legacy)
+node_modules/
+.expo/
+dist/
+npm-debug.*
+web-build/

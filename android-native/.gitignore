@@ -1,0 +1,26 @@
+# Built artifacts
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Gradle wrapper (提交 jar/properties，但不提交其他 gradle 缓存)
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Room schema exports
+app/schemas/
+
+# APK / AAB
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Kotlin
+*.kotlin_metadata

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LyrEcho</string>
+    <string name="tab_library">曲库</string>
+    <string name="tab_vocabulary">生词本</string>
+    <string name="tab_works">作品</string>
+    <string name="tab_settings">设置</string>
+</resources>

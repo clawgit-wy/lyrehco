@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    LyrEcho 启动图标前景：音符 + 文字
+    使用 VectorDrawable，自适应所有密度
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 音符主体 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,68 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M48,68 L48,38 L66,32 L66,62 M60,62 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    <!-- 音符连接横线 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,38 L66,32 L66,36 L48,42 Z" />
+</vector>
